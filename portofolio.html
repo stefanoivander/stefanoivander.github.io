@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>STEFANO IVANDER | Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#e5e2e1",
+                    "surface-container-low": "#1b1b1b",
+                    "primary-fixed": "#e2e2e2",
+                    "on-tertiary-container": "#006f77",
+                    "tertiary-fixed-dim": "#00dbe9",
+                    "on-tertiary-fixed-variant": "#004f54",
+                    "on-surface": "#e2e2e2",
+                    "on-primary-fixed-variant": "#454747",
+                    "surface-bright": "#393939",
+                    "inverse-surface": "#e2e2e2",
+                    "inverse-primary": "#5d5f5f",
+                    "on-surface-variant": "#c4c7c8",
+                    "surface-container-highest": "#353535",
+                    "on-error": "#690005",
+                    "primary-fixed-dim": "#c6c6c7",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "surface-dim": "#131313",
+                    "on-primary-container": "#636565",
+                    "error-container": "#93000a",
+                    "on-secondary-container": "#b7b5b4",
+                    "on-primary-fixed": "#1a1c1c",
+                    "secondary-container": "#474746",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-tint": "#c6c6c7",
+                    "tertiary-fixed": "#7df4ff",
+                    "on-background": "#e2e2e2",
+                    "outline": "#8e9192",
+                    "on-tertiary-fixed": "#002022",
+                    "inverse-on-surface": "#303030",
+                    "on-primary": "#2f3131",
+                    "outline-variant": "#444748",
+                    "surface": "#131313",
+                    "tertiary-container": "#7df4ff",
+                    "on-tertiary": "#00363a",
+                    "surface-container-lowest": "#0e0e0e",
+                    "tertiary": "#ffffff",
+                    "surface-variant": "#353535",
+                    "secondary": "#c8c6c5",
+                    "on-secondary": "#313030",
+                    "surface-container": "#1f1f1f",
+                    "surface-container-high": "#2a2a2a",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "background": "#131313",
+                    "on-secondary-fixed-variant": "#474746",
+                    "primary-container": "#e2e2e2",
+                    "primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-padding": "8rem",
+                    "container-max": "1200px",
+                    "unit": "4px",
+                    "gutter": "1.5rem"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Space Grotesk"],
+                    "headline-lg": ["Space Grotesk"],
+                    "headline-xl": ["Space Grotesk"],
+                    "label-caps": ["Space Grotesk"]
+            },
+            "fontSize": {
+                    "body-lg": ["1.125rem", {"lineHeight": "1.7", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "body-md": ["1rem", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-md": ["1.5rem", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-lg": ["3rem", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-xl": ["4.5rem", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["0.75rem", {"lineHeight": "1", "letterSpacing": "0.2em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glitch-divider {
+            height: 1px;
+            background: linear-gradient(90deg, rgba(255,255,255,0) 0%, rgba(255,255,255,0.1) 20%, rgba(255,255,255,0.5) 50%, rgba(255,255,255,0.1) 80%, rgba(255,255,255,0) 100%);
+            position: relative;
+        }
+        .data-node {
+            width: 4px;
+            height: 4px;
+            background: #ffffff;
+            position: absolute;
+            top: -2px;
+            left: 50%;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border: 1px solid rgba(255, 255, 255, 1);
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+        }
+        .btn-futuristic {
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-futuristic::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: #ffffff;
+            transform: scaleX(0);
+            transition: transform 0.3s ease;
+        }
+        .btn-futuristic:hover::after {
+            transform: scaleX(1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-black text-on-background selection:bg-primary selection:text-black">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 text-white font-['Space_Grotesk'] tracking-widest uppercase text-sm font-light">
+<div class="flex justify-between items-center px-8 py-6 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white" data-icon="terminal">terminal</span>
+<span class="text-xl font-bold tracking-tighter text-white">STEFANO IVANDER</span>
+</div>
+<nav class="hidden md:flex gap-12">
+<a class="text-white border-b border-white pb-1 transition-all duration-300" href="#">WORK</a>
+<a class="text-white/50 hover:text-white transition-all duration-300" href="#">ABOUT</a>
+<a class="text-white/50 hover:text-white transition-all duration-300" href="#">CONTACT</a>
+</nav>
+<div class="active:scale-95 duration-200 cursor-pointer">
+<span class="text-white tracking-[0.3em]">MENU</span>
+</div>
+</div>
+</header>
+<main class="pt-32">
+<!-- Hero Section -->
+<section class="px-8 mb-32 container mx-auto">
+<div class="max-w-4xl">
+<h1 class="font-headline-xl text-headline-xl mb-8 leading-none">
+                    ENGINEERING <br/> DIGITAL <br/> ARCHITECTURES.
+                </h1>
+<div class="glitch-divider w-24 mb-12">
+<div class="data-node"></div>
+</div>
+<p class="font-body-lg text-body-lg text-white/60 max-w-2xl">
+                    Stefano Ivander is a designer and technologist focused on high-performance interfaces and minimalist digital ecosystems. This is a collection of selected school projects.
+                </p>
+</div>
+</section>
+<!-- Projects Bento Grid -->
+<section class="px-8 container mx-auto mb-32">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-8">
+<!-- Project 01: Full Width Asymmetric -->
+<div class="md:col-span-8 group">
+<div class="glass-card aspect-[16/9] overflow-hidden relative mb-6">
+<img alt="Project 01" class="w-full h-full object-cover opacity-60 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="abstract 3d architectural geometry with sharp lighting and deep shadows in monochromatic black and white" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBL4rFx4ggqeGDvh0B3i90TvmDByewpxyzc0BnUQbEJdO9m_byTazS7nBd_v5MhlycZ0VC9n9ZaTlFUN3AU0DlX21rzx6yZDRG86UYjTlEB2neFjkgp5qpmIuchoECd69M7uarTkbhlEzbWBXZdacie5F6Vjhiyh5cvNCLluc3UtCFHR2U74Vw19Ix_fLDNjfkcHQJ_YM3lT4Kw07fCKxfuYUwIRb7Oo2ERL55UbB6rA9xS_DXJ_GvGM9-F_lg-JB5GhYs0qFynTHrd"/>
+<div class="absolute top-6 left-6 flex gap-2">
+<span class="font-label-caps text-label-caps border border-white/20 px-3 py-1 bg-black/40 backdrop-blur-sm">ACADEMIC / 2024</span>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between gap-4">
+<div class="max-w-lg">
+<h3 class="font-headline-md text-headline-md mb-2">NEURAL_DENSITY_01</h3>
+<p class="font-body-md text-body-md text-white/50">
+                                A research project exploring the intersection of generative algorithms and urban density mapping. Developed for the Advanced Informatics Lab.
+                            </p>
+</div>
+<div class="flex items-end">
+<button class="btn-futuristic font-label-caps text-label-caps border border-white px-8 py-4 bg-white text-black hover:bg-transparent hover:text-white transition-all duration-300">
+                                VIEW CASE STUDY
+                            </button>
+</div>
+</div>
+</div>
+<!-- Spacer for editorial layout -->
+<div class="hidden md:block md:col-span-4"></div>
+<!-- Project 02: Vertical Card -->
+<div class="hidden md:block md:col-span-4"></div>
+<div class="md:col-span-8 group">
+<div class="glass-card aspect-[16/9] overflow-hidden relative mb-6">
+<img alt="Project 02" class="w-full h-full object-cover opacity-60 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="high-tech computer hardware components macro shot with glowing neon white accents in dark room" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkncAXfiT5-C0BxcXqB7kY6v-9P8gK2F9tY_uJr0C7xi1Ta8bdHPTCSfYENDVSxn7AhoKRMT-6GPlZQvsqtfd55eAZtXyyAfiNloLsCMPljzDuqs4V31Q2DJCcks2cTdK5d4ldbp6BQ5vShC4YXP0d3bhdViFnJ8EtIUBiGHOwXxKNKxBoBGmkSHDbFjRiySFFl8atutrq5Yx8tHJHrNKAWCKrol9EC86qH0sbLOjNMPjI2_XGXr0CGZ234DYc7DtaBq5kWJnvHTUA"/>
+<div class="absolute top-6 left-6 flex gap-2">
+<span class="font-label-caps text-label-caps border border-white/20 px-3 py-1 bg-black/40 backdrop-blur-sm">DESIGN / 2023</span>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between gap-4">
+<div class="max-w-lg">
+<h3 class="font-headline-md text-headline-md mb-2">KINETIC_INTERFACE</h3>
+<p class="font-body-md text-body-md text-white/50">
+                                Prototyping non-linear navigation patterns for tactile display environments. A study in human-machine interaction and feedback loops.
+                            </p>
+</div>
+<div class="flex items-end">
+<button class="btn-futuristic font-label-caps text-label-caps border border-white px-8 py-4 bg-white text-black hover:bg-transparent hover:text-white transition-all duration-300">
+                                VIEW CASE STUDY
+                            </button>
+</div>
+</div>
+</div>
+<!-- Project 03: Centered Focus -->
+<div class="md:col-span-2 hidden md:block"></div>
+<div class="md:col-span-8 group">
+<div class="glass-card aspect-[16/7] overflow-hidden relative mb-6">
+<img alt="Project 03" class="w-full h-full object-cover opacity-60 grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-700" data-alt="satellite view of earth glowing with data transmission lines in monochromatic silver and black" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRVvVRAoK-ODLCNGf5aMprmin2ULCMGgnEKpWIatiInIyoKbIh73bvoDNJNOkRgiYzG7pUI7q3od1Z_527ouLY4mJxQPwmp8FtXkQLISmDFMl9ZwHCTw1NHzpTQTcXEoCl-7YZ63qJSIAOBZ6p2ahssI71wBwgAXhM1LZ7UXKCaiNRk7eWv3n5OcStqJ1HQS35O-bAkl8gj3kwsDb6Q9SPbspVv8P-Ate-xoP31dJpEmvCjnHk-5Jqs-MaY6SecpY3iz4YUdQKv8Tf"/>
+<div class="absolute top-6 left-6 flex gap-2">
+<span class="font-label-caps text-label-caps border border-white/20 px-3 py-1 bg-black/40 backdrop-blur-sm">RESEARCH / 2023</span>
+</div>
+</div>
+<div class="flex flex-col md:flex-row justify-between gap-4">
+<div class="max-w-lg">
+<h3 class="font-headline-md text-headline-md mb-2">GLOBAL_SIGNAL</h3>
+<p class="font-body-md text-body-md text-white/50">
+                                Visualizing real-time atmospheric data streams into an interactive 3D sculpture. Winner of the Dean's Innovation Award.
+                            </p>
+</div>
+<div class="flex items-end">
+<button class="btn-futuristic font-label-caps text-label-caps border border-white px-8 py-4 bg-white text-black hover:bg-transparent hover:text-white transition-all duration-300">
+                                VIEW CASE STUDY
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Skillset -->
+<section class="px-8 container mx-auto mb-32">
+<div class="border-t border-white/10 pt-16 grid grid-cols-1 md:grid-cols-12 gap-8">
+<div class="md:col-span-4">
+<h2 class="font-headline-md text-headline-md uppercase tracking-tighter">STACK &amp; <br/> TOOLS</h2>
+</div>
+<div class="md:col-span-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="border border-white/10 p-6 glass-card">
+<span class="font-label-caps text-label-caps text-white/40 block mb-4">01</span>
+<span class="font-body-md text-body-md text-white">TYPESCRIPT</span>
+</div>
+<div class="border border-white/10 p-6 glass-card">
+<span class="font-label-caps text-label-caps text-white/40 block mb-4">02</span>
+<span class="font-body-md text-body-md text-white">WEBGL / THREE.JS</span>
+</div>
+<div class="border border-white/10 p-6 glass-card">
+<span class="font-label-caps text-label-caps text-white/40 block mb-4">03</span>
+<span class="font-body-md text-body-md text-white">FIGMA</span>
+</div>
+<div class="border border-white/10 p-6 glass-card">
+<span class="font-label-caps text-label-caps text-white/40 block mb-4">04</span>
+<span class="font-body-md text-body-md text-white">REACTION</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact CTA -->
+<section class="px-8 container mx-auto mb-32">
+<div class="bg-white text-black p-16 md:p-32 text-center group cursor-pointer overflow-hidden relative">
+<h2 class="font-headline-xl text-headline-xl mb-8 relative z-10">START A PROJECT</h2>
+<div class="flex justify-center items-center gap-4 relative z-10">
+<span class="font-label-caps text-label-caps border border-black px-6 py-2">@stefanoivander</span>
+<span class="material-symbols-outlined" data-icon="arrow_forward">arrow_forward</span>
+</div>
+<div class="absolute inset-0 bg-neutral-200 translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-white/10 mt-32 bg-black text-white font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full">
+<div class="text-white font-black">STEFANO IVANDER</div>
+<div class="flex gap-8">
+<a class="hover:text-white hover:opacity-100 transition-opacity text-white/40" href="#">LINKEDIN</a>
+<a class="hover:text-white hover:opacity-100 transition-opacity text-white/40" href="#">GITHUB</a>
+<a class="hover:text-white hover:opacity-100 transition-opacity text-white/40" href="#">INSTAGRAM</a>
+<a class="hover:text-white hover:opacity-100 transition-opacity text-white/40" href="#">X</a>
+</div>
+<div class="text-white/40">© 2024 STEFANO IVANDER. ALL RIGHTS RESERVED.</div>
+</div>
+</footer>
+</body></html>

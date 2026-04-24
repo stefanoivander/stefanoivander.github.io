@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Contact — STEFANO IVANDER</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#e5e2e1",
+                    "surface-container-low": "#1b1b1b",
+                    "primary-fixed": "#e2e2e2",
+                    "on-tertiary-container": "#006f77",
+                    "tertiary-fixed-dim": "#00dbe9",
+                    "on-tertiary-fixed-variant": "#004f54",
+                    "on-surface": "#e2e2e2",
+                    "on-primary-fixed-variant": "#454747",
+                    "surface-bright": "#393939",
+                    "inverse-surface": "#e2e2e2",
+                    "inverse-primary": "#5d5f5f",
+                    "on-surface-variant": "#c4c7c8",
+                    "surface-container-highest": "#353535",
+                    "on-error": "#690005",
+                    "primary-fixed-dim": "#c6c6c7",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "surface-dim": "#131313",
+                    "on-primary-container": "#636565",
+                    "error-container": "#93000a",
+                    "on-secondary-container": "#b7b5b4",
+                    "on-primary-fixed": "#1a1c1c",
+                    "secondary-container": "#474746",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-tint": "#c6c6c7",
+                    "tertiary-fixed": "#7df4ff",
+                    "on-background": "#e2e2e2",
+                    "outline": "#8e9192",
+                    "on-tertiary-fixed": "#002022",
+                    "inverse-on-surface": "#303030",
+                    "on-primary": "#2f3131",
+                    "outline-variant": "#444748",
+                    "surface": "#131313",
+                    "tertiary-container": "#7df4ff",
+                    "on-tertiary": "#00363a",
+                    "surface-container-lowest": "#0e0e0e",
+                    "tertiary": "#ffffff",
+                    "surface-variant": "#353535",
+                    "secondary": "#c8c6c5",
+                    "on-secondary": "#313030",
+                    "surface-container": "#1f1f1f",
+                    "surface-container-high": "#2a2a2a",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "background": "#131313",
+                    "on-secondary-fixed-variant": "#474746",
+                    "primary-container": "#e2e2e2",
+                    "primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-padding": "8rem",
+                    "container-max": "1200px",
+                    "unit": "4px",
+                    "gutter": "1.5rem"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Space Grotesk"],
+                    "headline-lg": ["Space Grotesk"],
+                    "headline-xl": ["Space Grotesk"],
+                    "label-caps": ["Space Grotesk"]
+            },
+            "fontSize": {
+                    "body-lg": ["1.125rem", {"lineHeight": "1.7", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "body-md": ["1rem", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-md": ["1.5rem", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-lg": ["3rem", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-xl": ["4.5rem", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["0.75rem", {"lineHeight": "1", "letterSpacing": "0.2em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .glitch-divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+        .glitch-divider::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            top: -2px;
+            left: 20%;
+        }
+        input:focus + label,
+        textarea:focus + label,
+        input:not(:placeholder-shown) + label,
+        textarea:not(:placeholder-shown) + label {
+            transform: translateY(-24px);
+            font-size: 0.7rem;
+            letter-spacing: 0.3em;
+            color: white;
+        }
+        .form-glow:focus-within {
+            background: radial-gradient(circle at center, rgba(255,255,255,0.03) 0%, transparent 70%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-black text-white font-body-md overflow-x-hidden">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 flex justify-between items-center px-8 py-6 w-full">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-white" data-icon="terminal">terminal</span>
+<span class="text-xl font-bold tracking-tighter text-white font-headline-md">STEFANO IVANDER</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-headline-md text-sm font-light tracking-widest uppercase text-white/50 hover:text-white transition-all duration-300" href="#">HOME</a>
+<a class="font-headline-md text-sm font-light tracking-widest uppercase text-white/50 hover:text-white transition-all duration-300" href="#">WORKS</a>
+<a class="font-headline-md text-sm font-light tracking-widest uppercase text-white border-b border-white pb-1 transition-all duration-300" href="#">CONTACT</a>
+</div>
+<button class="font-headline-md text-sm font-light tracking-widest uppercase text-white active:scale-95 duration-200">MENU</button>
+</nav>
+<main class="pt-32 pb-16">
+<!-- Hero Section -->
+<section class="container mx-auto px-6 mb-32">
+<div class="max-w-4xl">
+<h1 class="font-headline-xl text-headline-xl mb-6">INQUIRIES_</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                    Establishing a connection for future-forward projects, digital architectural inquiries, and collaborative endeavors. 
+                    Drop a transmission below.
+                </p>
+</div>
+</section>
+<!-- Main Content Grid -->
+<section class="container mx-auto px-6">
+<div class="grid grid-cols-12 gap-y-16 md:gap-x-12">
+<!-- Contact Form Column -->
+<div class="col-span-12 lg:col-span-7">
+<form class="space-y-12 form-glow p-8 border border-white/5 bg-surface-container-lowest/50 backdrop-blur-sm" id="contactForm">
+<div class="relative group">
+<input class="w-full bg-transparent border-0 border-b border-white/20 py-4 px-0 focus:ring-0 focus:border-white transition-all peer font-headline-md text-lg" id="name" name="name" placeholder=" " required="" type="text"/>
+<label class="absolute left-0 top-4 font-label-caps text-white/40 pointer-events-none transition-all duration-300" for="name">Stefano Ivander Gavrila</label>
+<span class="error-msg hidden text-error text-[10px] mt-2 font-label-caps">REQUIRED_FIELD</span>
+</div>
+<div class="relative group">
+<input class="w-full bg-transparent border-0 border-b border-white/20 py-4 px-0 focus:ring-0 focus:border-white transition-all peer font-headline-md text-lg" id="email" name="email" placeholder=" " required="" type="email"/>
+<label class="absolute left-0 top-4 font-label-caps text-white/40 pointer-events-none transition-all duration-300" for="email">stefanoivander@gmail.com</label>
+<span class="error-msg hidden text-error text-[10px] mt-2 font-label-caps">INVALID_EMAIL_FORMAT</span>
+</div>
+<div class="relative group">
+<textarea class="w-full bg-transparent border-0 border-b border-white/20 py-4 px-0 focus:ring-0 focus:border-white transition-all peer font-headline-md text-lg resize-none" id="message" name="message" placeholder=" " required="" rows="4"></textarea>
+<label class="absolute left-0 top-4 font-label-caps text-white/40 pointer-events-none transition-all duration-300" for="message">Pharmacy Entrepreneur</label>
+<span class="error-msg hidden text-error text-[10px] mt-2 font-label-caps">CONTENT_EMPTY</span>
+</div>
+<div class="pt-4 flex flex-col md:flex-row items-center gap-6">
+<button class="group relative px-12 py-4 bg-white text-black font-label-caps text-sm hover:bg-transparent hover:text-white border border-white transition-all duration-300 w-full md:w-auto overflow-hidden" type="submit">
+<span class="relative z-10">INITIALIZE_SEND</span>
+<div class="absolute bottom-0 left-0 h-[2px] w-0 bg-white group-hover:w-full transition-all duration-500"></div>
+</button>
+<div class="font-label-caps text-[10px] tracking-widest text-white/30" id="formStatus">
+                                SYSTEM_READY // WAITING_FOR_INPUT
+                            </div>
+</div>
+</form>
+</div>
+<!-- Contact Info Sidebar -->
+<div class="col-span-12 lg:col-span-4 lg:col-start-9 space-y-16">
+<div>
+<h3 class="font-label-caps text-white/30 mb-8 flex items-center gap-2">
+<span class="w-2 h-2 bg-white rounded-full"></span>
+                            DIRECT_COORDINATES
+                        </h3>
+<ul class="space-y-6 font-headline-md text-xl">
+<li class="group">
+<a class="flex items-center gap-4 hover:translate-x-2 transition-transform" href="mailto:hello@stefanoivander.com">
+<span class="material-symbols-outlined text-white/20 group-hover:text-white" data-icon="alternate_email">alternate_email</span>
+<span>stefanoivander</span>
+</a>
+</li>
+<li class="group">
+<a class="flex items-center gap-4 hover:translate-x-2 transition-transform" href="tel:+6289668157835">
+<span class="material-symbols-outlined text-white/20 group-hover:text-white" data-icon="call">call</span>
+<span>+62 896 6815 7835</span>
+</a>
+</li>
+</ul>
+</div>
+<div class="glitch-divider"></div>
+<div>
+<h3 class="font-label-caps text-white/30 mb-8 flex items-center gap-2">
+<span class="w-2 h-2 bg-white rounded-full"></span>
+                            LOCATION_DATA
+                        </h3>
+<div class="w-full h-48 bg-surface-container-high border border-white/10 mb-6 overflow-hidden relative">
+<img class="w-full h-full object-cover opacity-50 grayscale hover:scale-110 transition-transform duration-700" data-alt="Monochrome minimalist map showing city grid of Tokyo at night with glowing white lines on dark gray background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBl3Jrk_798Rjq0Xa5zILFfVrGa3ZNN8YjYbuauoHm6KlmrYsE90jpLyJ2cfwG5rJ19AhrxYZWb2l1ufwYzAXNh9Iq-ezoZH2mbuFs1CM7Wo-0qa3iAa7WgvffHEIfqGSapzkvy0GpjnBT2dycbl5dq4Z52V7bMxL9d2HULgyRXeGG1jHgZLmk9OKRsTbsksIblDsXqrqR5MZuOZUrDdPPlsRtQIINflpyMNV-gwUcrqOK1dO4NIFa-L52fMBgiDk_gIOAkmw65UCaj"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black to-transparent"></div>
+<div class="absolute bottom-4 left-4 font-label-caps text-[10px]">CURRENT_ZONE: TOKYO_JP</div>
+</div>
+</div>
+<div>
+<h3 class="font-label-caps text-white/30 mb-6">TIMEZONE_SYNC</h3>
+<p class="font-headline-md text-white">GMT +9:00</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Social Links Section -->
+<section class="container mx-auto px-6 mt-32">
+<div class="grid grid-cols-2 md:grid-cols-4 border border-white/10">
+<a class="p-12 border-r border-b md:border-b-0 border-white/10 flex flex-col justify-between h-48 hover:bg-white hover:text-black transition-all group" href="#">
+<span class="font-label-caps text-[10px]">@stefanoivander</span>
+<span class="font-headline-md text-lg">LINKEDIN</span>
+</a>
+<a class="p-12 border-b md:border-b-0 md:border-r border-white/10 flex flex-col justify-between h-48 hover:bg-white hover:text-black transition-all group" href="#">
+<span class="font-label-caps text-[10px]">stefanoivander.github.io</span>
+<span class="font-headline-md text-lg">GITHUB</span>
+</a>
+<a class="p-12 border-r border-white/10 flex flex-col justify-between h-48 hover:bg-white hover:text-black transition-all group" href="#">
+<span class="font-label-caps text-[10px]">@stefanoivander</span>
+<span class="font-headline-md text-lg">INSTAGRAM</span>
+</a>
+<a class="p-12 flex flex-col justify-between h-48 hover:bg-white hover:text-black transition-all group" href="#">
+<span class="font-label-caps text-[10px]">@stefanoivander</span>
+<span class="font-headline-md text-lg">X_PLATFORM</span>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-white/10 mt-32 bg-black flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full">
+<div class="flex flex-col gap-4">
+<span class="text-white font-black font-headline-md tracking-tighter">STEFANO IVANDER</span>
+<p class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40">© 2024 STEFANO IVANDER. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40 hover:text-white transition-opacity" href="#">LINKEDIN</a>
+<a class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40 hover:text-white transition-opacity" href="#">GITHUB</a>
+<a class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40 hover:text-white transition-opacity" href="#">INSTAGRAM</a>
+<a class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40 hover:text-white transition-opacity" href="#">X</a>
+</div>
+</footer>
+<!-- Form Validation Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const form = document.getElementById('contactForm');
+            const statusText = document.getElementById('formStatus');
+            const inputs = form.querySelectorAll('input, textarea');
+
+            // Reset status on input
+            inputs.forEach(input => {
+                input.addEventListener('input', () => {
+                    const errorSpan = input.parentElement.querySelector('.error-msg');
+                    errorSpan.classList.add('hidden');
+                    input.classList.remove('border-error');
+                    statusText.textContent = 'SYSTEM_READY // PROCESSING_INPUT';
+                });
+            });
+
+            form.addEventListener('submit', (e) => {
+                e.preventDefault();
+                let isValid = true;
+
+                // Simple validation
+                inputs.forEach(input => {
+                    const errorSpan = input.parentElement.querySelector('.error-msg');
+                    
+                    if (!input.value.trim()) {
+                        errorSpan.classList.remove('hidden');
+                        input.classList.add('border-error');
+                        isValid = false;
+                    }
+
+                    if (input.type === 'email' && input.value.trim()) {
+                        const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+                        if (!emailPattern.test(input.value)) {
+                            errorSpan.textContent = 'INVALID_ENCRYPTION_FORMAT';
+                            errorSpan.classList.remove('hidden');
+                            input.classList.add('border-error');
+                            isValid = false;
+                        }
+                    }
+                });
+
+                if (isValid) {
+                    statusText.textContent = 'TRANSMITTING...';
+                    statusText.classList.add('text-white');
+                    
+                    // Simulate success
+                    setTimeout(() => {
+                        form.reset();
+                        statusText.textContent = 'TRANSMISSION_SUCCESSFUL // THANK_YOU';
+                        statusText.classList.remove('text-white');
+                        statusText.classList.add('text-tertiary-fixed-dim');
+                        
+                        setTimeout(() => {
+                            statusText.textContent = 'SYSTEM_READY // WAITING_FOR_INPUT';
+                            statusText.classList.remove('text-tertiary-fixed-dim');
+                        }, 5000);
+                    }, 1500);
+                } else {
+                    statusText.textContent = 'TRANSMISSION_ERROR // CHECK_COORDINATES';
+                    statusText.classList.add('text-error');
+                }
+            });
+        });
+    </script>
+</body></html>

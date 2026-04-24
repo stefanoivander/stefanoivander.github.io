@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#e5e2e1",
+                    "surface-container-low": "#1b1b1b",
+                    "primary-fixed": "#e2e2e2",
+                    "on-tertiary-container": "#006f77",
+                    "tertiary-fixed-dim": "#00dbe9",
+                    "on-tertiary-fixed-variant": "#004f54",
+                    "on-surface": "#e2e2e2",
+                    "on-primary-fixed-variant": "#454747",
+                    "surface-bright": "#393939",
+                    "inverse-surface": "#e2e2e2",
+                    "inverse-primary": "#5d5f5f",
+                    "on-surface-variant": "#c4c7c8",
+                    "surface-container-highest": "#353535",
+                    "on-error": "#690005",
+                    "primary-fixed-dim": "#c6c6c7",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "surface-dim": "#131313",
+                    "on-primary-container": "#636565",
+                    "error-container": "#93000a",
+                    "on-secondary-container": "#b7b5b4",
+                    "on-primary-fixed": "#1a1c1c",
+                    "secondary-container": "#474746",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-tint": "#c6c6c7",
+                    "tertiary-fixed": "#7df4ff",
+                    "on-background": "#e2e2e2",
+                    "outline": "#8e9192",
+                    "on-tertiary-fixed": "#002022",
+                    "inverse-on-surface": "#303030",
+                    "on-primary": "#2f3131",
+                    "outline-variant": "#444748",
+                    "surface": "#131313",
+                    "tertiary-container": "#7df4ff",
+                    "on-tertiary": "#00363a",
+                    "surface-container-lowest": "#0e0e0e",
+                    "tertiary": "#ffffff",
+                    "surface-variant": "#353535",
+                    "secondary": "#c8c6c5",
+                    "on-secondary": "#313030",
+                    "surface-container": "#1f1f1f",
+                    "surface-container-high": "#2a2a2a",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "background": "#131313",
+                    "on-secondary-fixed-variant": "#474746",
+                    "primary-container": "#e2e2e2",
+                    "primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-padding": "8rem",
+                    "container-max": "1200px",
+                    "unit": "4px",
+                    "gutter": "1.5rem"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Space Grotesk"],
+                    "headline-lg": ["Space Grotesk"],
+                    "headline-xl": ["Space Grotesk"],
+                    "label-caps": ["Space Grotesk"]
+            },
+            "fontSize": {
+                    "body-lg": ["1.125rem", {"lineHeight": "1.7", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "body-md": ["1rem", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-md": ["1.5rem", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-lg": ["3rem", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-xl": ["4.5rem", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["0.75rem", {"lineHeight": "1", "letterSpacing": "0.2em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #000000;
+            color: #ffffff;
+            overflow-x: hidden;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .glitch-divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+        .glitch-divider::after {
+            content: '';
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            top: -1.5px;
+            left: 20%;
+        }
+        .glass-card {
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        .glass-card:hover {
+            border-color: rgba(255, 255, 255, 1);
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+        }
+        .text-glow {
+            text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+        }
+        .btn-primary-custom {
+            background-color: white;
+            color: black;
+            position: relative;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+        .btn-primary-custom:hover {
+            background-color: transparent;
+            color: white;
+            border: 1px solid white;
+        }
+        .btn-primary-custom::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 2px;
+            background: black;
+            transition: background 0.3s ease;
+        }
+        .btn-primary-custom:hover::after {
+            background: white;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-black text-on-background selection:bg-white selection:text-black">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10 flex justify-between items-center px-8 py-6 w-full">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-white" data-icon="terminal">terminal</span>
+<span class="text-xl font-bold tracking-tighter text-white font-headline-md">STEFANO IVANDER</span>
+</div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-['Space_Grotesk'] tracking-widest uppercase text-sm font-light text-white border-b border-white pb-1 transition-all duration-300" href="#">HOME</a>
+<a class="font-['Space_Grotesk'] tracking-widest uppercase text-sm font-light text-white/50 hover:text-white transition-all duration-300" href="#">WORK</a>
+<a class="font-['Space_Grotesk'] tracking-widest uppercase text-sm font-light text-white/50 hover:text-white transition-all duration-300" href="#">ABOUT</a>
+<a class="font-['Space_Grotesk'] tracking-widest uppercase text-sm font-light text-white/50 hover:text-white transition-all duration-300" href="#">CONTACT</a>
+</nav>
+<button class="font-['Space_Grotesk'] tracking-widest uppercase text-sm font-light text-white active:scale-95 duration-200">MENU</button>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="min-h-screen flex flex-col justify-center items-center pt-32 px-6">
+<div class="container mx-auto grid grid-cols-12 gap-gutter items-center">
+<div class="col-span-12 lg:col-span-7 flex flex-col gap-8">
+<div class="inline-flex items-center gap-2 px-3 py-1 border border-white/20 w-fit">
+<span class="w-1.5 h-1.5 bg-white rounded-full animate-pulse"></span>
+<span class="font-label-caps text-label-caps text-white">AVAILABLE FOR PROJECTS</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl text-white tracking-tighter leading-none">
+                        DESIGNING THE <br/> <span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-white/40">FUTURE OF PHARMACY</span>
+</h1>
+<p class="font-body-lg text-body-lg text-white/60 max-w-xl">
+                        Student | Beginner Web Designer | Pharmacy Entrepreneur. Bridging the gap between pharmaceutical precision and digital elegance.
+                    </p>
+<div class="flex gap-6 mt-4">
+<button class="btn-primary-custom px-8 py-4 font-label-caps text-label-caps uppercase tracking-widest">
+                            VIEW PROJECTS
+                        </button>
+<button class="border border-white/20 px-8 py-4 font-label-caps text-label-caps uppercase tracking-widest hover:border-white transition-colors">
+                            CONTACT ME
+                        </button>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-5 relative mt-16 lg:mt-0">
+<div class="aspect-square grayscale filter brightness-75 border border-white/10 p-4">
+<img alt="Stefano Ivander Profile" class="w-full h-full object-cover grayscale" data-alt="high-contrast black and white studio portrait of a young man with a focused expression, dramatic side lighting and dark shadows" src="foto pribadi.jpeg"/>
+</div>
+<div class="absolute -bottom-8 -left-8 glass-card p-6 bg-black/40 hidden md:block">
+<span class="font-label-caps text-[10px] text-white/40 block mb-2">CURRENT LOCATION</span>
+<span class="font-headline-md text-sm text-white tracking-widest">SURABAYA, ID</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Glitch Divider -->
+<div class="container mx-auto px-6">
+<div class="glitch-divider"></div>
+</div>
+<!-- Skills Section - Bento Grid -->
+<section class="py-section-padding px-6">
+<div class="container mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+<div class="max-w-2xl">
+<span class="font-label-caps text-label-caps text-white/40 mb-4 block">EXPERTISE</span>
+<h2 class="font-headline-lg text-headline-lg text-white">CRAFTING HYBRID <br/> EXPERIENCES</h2>
+</div>
+<p class="font-body-md text-body-md text-white/40 max-w-xs text-right hidden md:block">
+                        Combining scientific methodology with creative visual structures to solve complex digital problems.
+                    </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Skill Card 1 -->
+<div class="glass-card p-8 flex flex-col gap-12 md:col-span-2">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-4xl text-white" data-icon="web">web</span>
+<span class="font-label-caps text-xs text-white/20">01</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-white mb-4">Web Design</h3>
+<p class="font-body-md text-body-md text-white/60 mb-6">Creating high-fidelity interfaces that focus on user flow, monochromatic aesthetics, and mathematical grid systems.</p>
+<div class="flex flex-wrap gap-2">
+<span class="border border-white/10 px-3 py-1 font-label-caps text-[10px] text-white/60 uppercase">Tailwind CSS</span>
+<span class="border border-white/10 px-3 py-1 font-label-caps text-[10px] text-white/60 uppercase">UI/UX</span>
+<span class="border border-white/10 px-3 py-1 font-label-caps text-[10px] text-white/60 uppercase">Figma</span>
+</div>
+</div>
+</div>
+<!-- Skill Card 2 -->
+<div class="glass-card p-8 flex flex-col gap-12">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-4xl text-white" data-icon="medication">medication</span>
+<span class="font-label-caps text-xs text-white/20">02</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-white mb-4">Pharma Entr.</h3>
+<p class="font-body-md text-body-md text-white/60 mb-6">Innovating the pharmacy experience through digital-first management systems and streamlined health services.</p>
+<div class="flex flex-wrap gap-2">
+<span class="border border-white/10 px-3 py-1 font-label-caps text-[10px] text-white/60 uppercase">Strategy</span>
+<span class="border border-white/10 px-3 py-1 font-label-caps text-[10px] text-white/60 uppercase">HealthTech</span>
+</div>
+</div>
+</div>
+<!-- Skill Card 3 -->
+<div class="glass-card p-8 flex flex-col gap-12">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-4xl text-white" data-icon="school">school</span>
+<span class="font-label-caps text-xs text-white/20">03</span>
+</div>
+<div>
+<h3 class="font-headline-md text-headline-md text-white mb-4">Education</h3>
+<p class="font-body-md text-body-md text-white/60 mb-6">Continuous learning in pharmacology and web technologies to stay at the intersection of both fields.</p>
+</div>
+</div>
+<!-- Skill Card 4 -->
+<div class="glass-card p-8 flex flex-col gap-12 md:col-span-2">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-4xl text-white" data-icon="developer_mode">developer_mode</span>
+<span class="font-label-caps text-xs text-white/20">04</span>
+</div>
+<div class="grid md:grid-cols-2 gap-8">
+<div>
+<h3 class="font-headline-md text-headline-md text-white mb-4">Development</h3>
+<p class="font-body-md text-body-md text-white/60">Translating complex designs into functional, clean code using modern frameworks and minimalist principles.</p>
+</div>
+<ul class="flex flex-col gap-3 pt-2">
+<li class="flex items-center gap-4 font-label-caps text-xs text-white/80">
+<span class="text-white">+</span> HTML / CSS / JS
+                                </li>
+<li class="flex items-center gap-4 font-label-caps text-xs text-white/80">
+<span class="text-white">+</span> REACT ECOSYSTEM
+                                </li>
+<li class="flex items-center gap-4 font-label-caps text-xs text-white/80">
+<span class="text-white">+</span> RESPONSIVE SYSTEMS
+                                </li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-padding px-6 bg-white text-black">
+<div class="container mx-auto text-center py-20">
+<span class="font-label-caps text-label-caps mb-8 block">READY TO START?</span>
+<h2 class="font-headline-xl text-headline-xl mb-12 tracking-tight leading-none">LET'S BUILD <br/> THE NEXT CHAPTER.</h2>
+<a class="inline-block border-b-2 border-black pb-2 font-headline-md text-2xl hover:opacity-50 transition-opacity" href="@stefanoivander">
+                    @stefanoivander
+                </a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-white/10 mt-32 bg-black flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full">
+<div class="flex flex-col gap-4 items-center md:items-start">
+<div class="text-white font-black font-headline-md tracking-tighter">STEFANO IVANDER</div>
+<p class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40">© 2026 STEFANO IVANDER. ALL RIGHTS RESERVED.</p>
+</div>
+<div class="flex gap-8">
+<a class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40 hover:text-white transition-all duration-300" href="#">LINKEDIN</a>
+<a class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40 hover:text-white transition-all duration-300" href="#">GITHUB</a>
+<a class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40 hover:text-white transition-all duration-300" href="#">INSTAGRAM</a>
+<a class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40 hover:text-white transition-all duration-300" href="#">X</a>
+</div>
+</footer>
+</body></html>

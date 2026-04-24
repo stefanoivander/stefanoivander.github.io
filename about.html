@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed": "#e5e2e1",
+                    "surface-container-low": "#1b1b1b",
+                    "primary-fixed": "#e2e2e2",
+                    "on-tertiary-container": "#006f77",
+                    "tertiary-fixed-dim": "#00dbe9",
+                    "on-tertiary-fixed-variant": "#004f54",
+                    "on-surface": "#e2e2e2",
+                    "on-primary-fixed-variant": "#454747",
+                    "surface-bright": "#393939",
+                    "inverse-surface": "#e2e2e2",
+                    "inverse-primary": "#5d5f5f",
+                    "on-surface-variant": "#c4c7c8",
+                    "surface-container-highest": "#353535",
+                    "on-error": "#690005",
+                    "primary-fixed-dim": "#c6c6c7",
+                    "on-error-container": "#ffdad6",
+                    "error": "#ffb4ab",
+                    "surface-dim": "#131313",
+                    "on-primary-container": "#636565",
+                    "error-container": "#93000a",
+                    "on-secondary-container": "#b7b5b4",
+                    "on-primary-fixed": "#1a1c1c",
+                    "secondary-container": "#474746",
+                    "on-secondary-fixed": "#1c1b1b",
+                    "surface-tint": "#c6c6c7",
+                    "tertiary-fixed": "#7df4ff",
+                    "on-background": "#e2e2e2",
+                    "outline": "#8e9192",
+                    "on-tertiary-fixed": "#002022",
+                    "inverse-on-surface": "#303030",
+                    "on-primary": "#2f3131",
+                    "outline-variant": "#444748",
+                    "surface": "#131313",
+                    "tertiary-container": "#7df4ff",
+                    "on-tertiary": "#00363a",
+                    "surface-container-lowest": "#0e0e0e",
+                    "tertiary": "#ffffff",
+                    "surface-variant": "#353535",
+                    "secondary": "#c8c6c5",
+                    "on-secondary": "#313030",
+                    "surface-container": "#1f1f1f",
+                    "surface-container-high": "#2a2a2a",
+                    "secondary-fixed-dim": "#c8c6c5",
+                    "background": "#131313",
+                    "on-secondary-fixed-variant": "#474746",
+                    "primary-container": "#e2e2e2",
+                    "primary": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "section-padding": "8rem",
+                    "container-max": "1200px",
+                    "unit": "4px",
+                    "gutter": "1.5rem"
+            },
+            "fontFamily": {
+                    "body-lg": ["Inter"],
+                    "body-md": ["Inter"],
+                    "headline-md": ["Space Grotesk"],
+                    "headline-lg": ["Space Grotesk"],
+                    "headline-xl": ["Space Grotesk"],
+                    "label-caps": ["Space Grotesk"]
+            },
+            "fontSize": {
+                    "body-lg": ["1.125rem", {"lineHeight": "1.7", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "body-md": ["1rem", {"lineHeight": "1.6", "letterSpacing": "0em", "fontWeight": "400"}],
+                    "headline-md": ["1.5rem", {"lineHeight": "1.4", "letterSpacing": "0.02em", "fontWeight": "500"}],
+                    "headline-lg": ["3rem", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                    "headline-xl": ["4.5rem", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "label-caps": ["0.75rem", {"lineHeight": "1", "letterSpacing": "0.2em", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+        .glitch-divider {
+            height: 1px;
+            background: rgba(255, 255, 255, 0.1);
+            position: relative;
+        }
+        .glitch-divider::after {
+            content: '';
+            position: absolute;
+            left: 20%;
+            top: -2px;
+            width: 4px;
+            height: 4px;
+            background: white;
+        }
+        .glass-card {
+            background: rgba(26, 26, 26, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .glass-card:hover {
+            border: 1px solid rgba(255, 255, 255, 0.4);
+            box-shadow: 0 0 30px rgba(255, 255, 255, 0.05);
+        }
+        body {
+            background-color: #000000;
+            color: #e2e2e2;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="antialiased overflow-x-hidden">
+<!-- TopAppBar Component -->
+<header class="bg-black/80 backdrop-blur-md text-white fixed top-0 w-full z-50 border-b border-white/10">
+<div class="flex justify-between items-center px-8 py-6 w-full">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-white" data-icon="terminal">terminal</span>
+<span class="text-xl font-bold tracking-tighter text-white font-['Space_Grotesk']">STEFANO IVANDER</span>
+</div>
+<nav class="hidden md:flex gap-12 font-['Space_Grotesk'] tracking-widest uppercase text-sm font-light">
+<a class="text-white/50 hover:text-white transition-all duration-300" href="#">HOME</a>
+<a class="text-white border-b border-white pb-1 transition-all duration-300" href="#">ABOUT</a>
+<a class="text-white/50 hover:text-white transition-all duration-300" href="#">PROJECTS</a>
+<a class="text-white/50 hover:text-white transition-all duration-300" href="#">CONTACT</a>
+</nav>
+<button class="font-['Space_Grotesk'] tracking-widest uppercase text-sm font-light text-white active:scale-95 duration-200">
+                MENU
+            </button>
+</div>
+</header>
+<main class="container-fluid px-0">
+<!-- Hero Section / Identity -->
+<section class="min-h-screen flex flex-col justify-center items-center px-8 pt-32">
+<div class="max-w-[container-max] w-full grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-8">
+<span class="font-label-caps text-label-caps text-white/40 mb-8 block">SYSTEM / ORIGIN</span>
+<h1 class="font-headline-xl text-headline-xl mb-12 leading-none uppercase">
+                        STEFANO <br/>
+<span class="text-white/20">IVANDER</span>
+</h1>
+<div class="glitch-divider mb-12 w-1/2"></div>
+<p class="font-body-lg text-body-lg text-white/70 max-w-2xl">
+                        A digital architect focused on the intersection of minimalist aesthetics and futuristic functionality. Based in the void between data and design.
+                    </p>
+</div>
+<div class="col-span-12 md:col-span-4 flex items-end justify-end">
+<div class="relative w-full aspect-[3/4] border border-white/10 grayscale overflow-hidden">
+<img alt="Stefano Ivander Profile" class="w-full h-full object-cover" data-alt="Monochromatic portrait of a young man in dark techwear, cinematic lighting with high contrast and sharp shadows, minimalist studio background" src="foto pribadi.jpeg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bio / Philosophy Section -->
+<section class="py-section-padding px-8 bg-surface-container-lowest">
+<div class="max-w-[container-max] mx-auto grid grid-cols-12 gap-gutter">
+<div class="col-span-12 md:col-span-4 mb-16 md:mb-0">
+<h2 class="font-headline-lg text-headline-lg leading-tight uppercase">THE <br/>CORE</h2>
+</div>
+<div class="col-span-12 md:col-span-8 flex flex-col gap-12">
+<div class="glass-card p-12">
+<p class="font-body-lg text-body-lg mb-8">
+                            Born with a curiosity for systems, I have spent the last decade refining my perspective on visual clarity. My work is defined by what is absent as much as what is present. I believe in the power of negative space to amplify intent.
+                        </p>
+<p class="font-body-lg text-body-lg text-white/50">
+                            Whether it's building clean interfaces or architecting complex data structures, my goal remains the same: to create experiences that feel inevitable.
+                        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="border border-white/10 p-8">
+<span class="material-symbols-outlined text-white mb-4" data-icon="memory">memory</span>
+<h4 class="font-headline-md text-headline-md mb-4 uppercase">LOGIC</h4>
+<p class="font-body-md text-body-md text-white/50">A methodical approach to problem-solving, rooted in mathematical precision.</p>
+</div>
+<div class="border border-white/10 p-8">
+<span class="material-symbols-outlined text-white mb-4" data-icon="token">token</span>
+<h4 class="font-headline-md text-headline-md mb-4 uppercase">AESTHETIC</h4>
+<p class="font-body-md text-body-md text-white/50">High-contrast, monochromatic visuals that demand focus and clarity.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Education & Path Section -->
+<section class="py-section-padding px-8">
+<div class="max-w-[container-max] mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-baseline mb-24 gap-8">
+<h2 class="font-headline-lg text-headline-lg uppercase">EDUCATION</h2>
+<div class="h-[1px] flex-grow bg-white/10 mx-12 hidden md:block"></div>
+<span class="font-label-caps text-label-caps text-white/40">TIMELINE_01</span>
+</div>
+<div class="grid grid-cols-12 gap-gutter border-l border-white/10 ml-4 md:ml-0">
+<div class="col-span-12 md:col-start-2 md:col-span-10 relative pb-16 pl-8">
+<div class="absolute -left-[33px] md:-left-[9px] top-0 w-4 h-4 bg-white"></div>
+<div class="flex flex-col md:flex-row justify-between mb-4">
+<h3 class="font-headline-md text-headline-md uppercase">SMK / HIGH SCHOOL</h3>
+<span class="font-label-caps text-label-caps text-white/60">2023 — 2026</span>
+</div>
+<p class="font-body-lg text-body-lg text-white/50 mb-6">
+                            Specialized in Mathematics and Natural Sciences. This period was instrumental in developing a rigorous analytical mindset and a passion for structured learning systems.
+                        </p>
+<div class="flex flex-wrap gap-4">
+<span class="px-3 py-1 border border-white/20 text-[10px] tracking-widest uppercase font-bold">ALGORITHMS</span>
+<span class="px-3 py-1 border border-white/20 text-[10px] tracking-widest uppercase font-bold">PHYSICS</span>
+<span class="px-3 py-1 border border-white/20 text-[10px] tracking-widest uppercase font-bold">LOGIC</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Bento Grid: Hobbies & Personal Interests -->
+<section class="py-section-padding px-8 bg-surface-container-low">
+<div class="max-w-[container-max] mx-auto">
+<div class="mb-24 text-center">
+<h2 class="font-headline-lg text-headline-lg uppercase mb-4">OFF_CYCLE</h2>
+<p class="font-body-md text-body-md text-white/40 uppercase tracking-widest">Interests beyond the terminal</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-4 grid-rows-2 gap-6 h-auto md:h-[600px]">
+<!-- Hobby 1: Photography -->
+<div class="md:col-span-2 md:row-span-2 glass-card overflow-hidden group relative">
+<img alt="Minimalist Photography" class="w-full h-full object-cover grayscale opacity-40 group-hover:opacity-60 transition-opacity duration-500" data-alt="Close up of a vintage film camera on a stark white surface with sharp shadows and high contrast" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkKvRvEXMnKqygRqgk4ZHSYMC2DDSDhw6gF51990AGmd4IErh9bMjkfzWqyzVC8pG73ZSWboTAeDkMuotIm9TSLtvhINsVj2upD36yWE0V0pMD7-FHuRQ5D2iAmpKKkshPmlvx0KNMLiZL5_ALlGar84Btim-O9HLEdpceEzEqVgaJXvtSp0BmWD4Je91VpeXySjGebNOj684eI0x-dRKNZH4ANX9y9ZnMWq2mpcKXjJCIZJMfskGApFeZv1WXaHGUYZlENPYAu4Xt"/>
+<div class="absolute inset-0 p-8 flex flex-col justify-end">
+<h4 class="font-headline-md text-headline-md uppercase mb-2">STILL LIFE</h4>
+<p class="font-body-md text-body-md text-white/60">Capturing the silence of modern architecture through a monochromatic lens.</p>
+</div>
+</div>
+<!-- Hobby 2: Sound Design -->
+<div class="md:col-span-2 md:row-span-1 glass-card p-8 flex flex-col justify-between border-l-4 border-white">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-white text-4xl" data-icon="graphic_eq">graphic_eq</span>
+<span class="font-label-caps text-[10px] text-white/30">MODULE_A</span>
+</div>
+<div>
+<h4 class="font-headline-md text-headline-md uppercase mb-2">SOUND DESIGN</h4>
+<p class="font-body-md text-body-md text-white/60">Crafting ambient soundscapes for focused environments.</p>
+</div>
+</div>
+<!-- Hobby 3: Urban Exploration -->
+<div class="md:col-span-1 md:row-span-1 glass-card p-8 flex flex-col justify-between">
+<span class="material-symbols-outlined text-white" data-icon="explore">explore</span>
+<h4 class="font-label-caps text-label-caps uppercase mt-4">URBANISM</h4>
+</div>
+<!-- Hobby 4: Tech Stack -->
+<div class="md:col-span-1 md:row-span-1 glass-card p-8 flex flex-col justify-between bg-white text-black">
+<span class="material-symbols-outlined text-black" data-icon="code">code</span>
+<h4 class="font-label-caps text-label-caps uppercase mt-4">SYSTEMS</h4>
+</div>
+</div>
+</div>
+</section>
+<!-- Future Goals Section -->
+<section class="py-section-padding px-8">
+<div class="max-w-[container-max] mx-auto border border-white/10 p-12 md:p-24 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-64 h-64 bg-white/5 blur-[120px]"></div>
+<div class="relative z-10">
+<h2 class="font-headline-lg text-headline-lg uppercase mb-16">FUTURE <br/><span class="text-white/30">OBJECTIVES</span></h2>
+<div class="space-y-12">
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<span class="font-headline-md text-white/20">01</span>
+<div>
+<h4 class="font-headline-md text-headline-md uppercase mb-2">HUMAN-SYSTEM SYNERGY</h4>
+<p class="font-body-lg text-body-lg text-white/50 max-w-xl">Developing interfaces that feel like a natural extension of the human mind, reducing friction between thought and execution.</p>
+</div>
+</div>
+<div class="glitch-divider"></div>
+<div class="flex flex-col md:flex-row gap-8 items-start">
+<span class="font-headline-md text-white/20">02</span>
+<div>
+<h4 class="font-headline-md text-headline-md uppercase mb-2">MINIMALIST INFRASTRUCTURE</h4>
+<p class="font-body-lg text-body-lg text-white/50 max-w-xl">Building tools that prioritize longevity and efficiency over trends, establishing a new standard for digital sustainability.</p>
+</div>
+</div>
+</div>
+<div class="mt-24">
+<button class="bg-white text-black px-12 py-4 font-label-caps text-label-caps hover:bg-transparent hover:text-white border border-white transition-all duration-300 relative group">
+                            INITIATE COLLABORATION
+                            <span class="absolute bottom-0 left-0 w-full h-[2px] bg-black group-hover:bg-white transition-colors duration-300"></span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer Component -->
+<footer class="bg-black text-white w-full border-t border-white/10 mt-32">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 gap-8 w-full">
+<div class="flex flex-col gap-4">
+<span class="text-white font-black font-['Space_Grotesk'] text-xl tracking-tighter">STEFANO IVANDER</span>
+<span class="font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase text-white/40">© 2026 STEFANO IVANDER. ALL RIGHTS RESERVED.</span>
+</div>
+<div class="flex gap-12 font-['Space_Grotesk'] text-[10px] tracking-[0.2em] uppercase">
+<a class="text-white/40 hover:text-white hover:opacity-100 transition-opacity" href="#">LINKEDIN</a>
+<a class="text-white/40 hover:text-white hover:opacity-100 transition-opacity" href="#">GITHUB</a>
+<a class="text-white/40 hover:text-white hover:opacity-100 transition-opacity" href="#">INSTAGRAM</a>
+<a class="text-white/40 hover:text-white hover:opacity-100 transition-opacity" href="#">X</a>
+</div>
+</div>
+</footer>
+</body></html>
